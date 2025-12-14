@@ -1,13 +1,81 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.navbar {
+  background: #007bff;
+  color: white;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar button {
+  background: white;
+  color: #007bff;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.boards {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+}
+
+.board {
+  background: #e9ecef;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+}
+
+.task-card {
+  background: white;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.task-card button {
+  margin-top: 6px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+}
+
+.modal-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: white;
+  padding: 16px;
+  width: 300px;
+  border-radius: 6px;
+}
+
+.modal input,
+.modal textarea,
+.modal select {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 6px;
+}
+
+.cancel {
+  background: #6c757d;
 }
