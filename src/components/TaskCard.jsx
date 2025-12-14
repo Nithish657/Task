@@ -26,14 +26,14 @@ function TaskCard({ task, setActiveTask, setShowModal, setTasks }) {
 
         <button onClick={deleteTask}>Delete</button>
       </div>
-      
+
       <style>{`
         .task-card {
-          background-color: white;
+          background-color: #3856dbff;
           padding: 10px;
           margin-bottom: 10px;
           border-radius: 6px;
-          box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+          box-shadow: 0 2px 5px rgba(255, 255, 255, 1);
           cursor: pointer;
         }
 
@@ -48,7 +48,7 @@ function TaskCard({ task, setActiveTask, setShowModal, setTasks }) {
         }
 
         .task-card small {
-          color: #000000ff;
+          color: #ffffffff;
         }
 
         .task-card button {

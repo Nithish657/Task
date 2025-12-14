@@ -36,7 +36,7 @@ function Board({ title, tasks, setTasks, setActiveTask, setShowModal }) {
 
       <style>{`
         .board {
-          background-color: #b6b6b6ff;
+          background-color: #f0f0f0ff;
           padding: 30px;
           border-radius: 10px;
           width: 400px;
